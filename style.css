@@ -1,0 +1,433 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: auto;
+}
+
+header {
+
+    margin-top: 15px;
+    height: 100vh;
+    background-image: url("./img1.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: soft-light;
+    background-color: rgba(0, 0, 0, 0.659);
+    color: white;
+}
+
+#nav {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 110px;
+}
+
+#nav img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-left: 41px;
+}
+
+#nav ul {
+
+    width: 32%;
+    height: 80px;
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 191px;
+    font-weight: bolder;
+    color: rgba(255, 255, 255, 0.767);
+}
+
+#nav button {
+    width: 110px;
+    height: 50px;
+    background: transparent;
+    color: white;
+    margin-right: 41px;
+    border-radius: 21px;
+}
+
+#nav2 {
+
+    margin-top: 101px;
+    height: 400px;
+    width: 70%;
+    text-align: center;
+    margin-left: 210px;
+}
+
+#nav2 img {
+    width: 80px;
+    height: 80px;
+    margin-top: 21px;
+
+}
+
+#nav2 p {
+    margin-top: 14px;
+    font-size: 22px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.675);
+}
+
+#nav2 h2 {
+    margin-top: 14px;
+    font-size: 60px;
+}
+
+#nav2 button {
+    margin-top: 18px;
+    width: 160px;
+    height: 60px;
+    background: transparent;
+    border-radius: 25px;
+    color: white;
+    border: 2px solid white;
+    font-weight: bolder;
+}
+
+main {
+
+    margin-top: 31px;
+    width: 100%;
+    height: auto;
+}
+
+#main1 {
+
+    margin-top: 11px;
+    height: 220px;
+    width: 50%;
+    text-align: center;
+    margin-left: 350px;
+}
+
+#main1 h5 {
+    font-size: 20px;
+    margin-top: 15px;
+
+}
+
+#main1 h2 {
+    font-size: 50px;
+}
+
+#main1 p {
+    font-size: 22px;
+    margin-top: 15px;
+    color: rgba(0, 0, 0, 0.841);
+}
+
+#main2 {
+
+    margin-top: 31px;
+}
+
+#main3 {
+    
+    margin-top: 11px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+
+
+.main5 {
+    
+    margin-top: 71px;
+    width: 300px;
+    height: 300px;
+    text-align: center;
+
+}
+
+.main5 h3 {
+    font-size: 20px;
+    margin-top: 11px;
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+}
+
+.main5 h5 {
+    margin-top: 11px;
+    font-size: 20px;
+    color: rgb(24, 117, 154);
+    font-weight: bolder;
+
+}
+
+.main5 p {
+    margin-top: 11px;
+    font-size: 20px;
+}
+
+#great {
+    margin-top: 51px;
+    
+    height: 170vh;
+    background-image: url("./bk img.jpg");
+    background-blend-mode: soft-light;
+    background-color: rgba(0, 0, 0, 0.755);
+    color: white;
+
+}
+
+#great1 {
+    text-align: center;
+    margin-top: 51px;
+   
+    width: 45%;
+    margin-left: 450px;
+}
+
+#great1 h5 {
+    margin-top: 31px;
+    font-size: 21px;
+    color: rgba(255, 255, 255, 0.747);
+}
+
+#great1 h2 {
+    margin-top: 11px;
+    font-size: 55px;
+}
+
+#great1 p {
+    margin-top: 11px;
+    font-size: 25px;
+    color: rgba(255, 255, 255, 0.747);
+}
+
+#great2 {
+   
+    margin-top: 16px;
+    width: 100%;
+    height: 770px;
+}
+
+.great3 {
+    
+    width: 100%;
+    height: 400px;
+    margin-top: 11px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.great4 {
+    
+    width: 23%;
+    height: 300px;
+    text-align: center;
+}
+
+.great4 img {
+    margin-top: 8px;
+    width: 70px;
+    height: 70px;
+}
+
+.great4 h4 {
+    margin-top: 11px;
+    font-size: 20px;
+    color: rgb(56, 56, 227);
+    font-weight: bolder;
+}
+
+.great4 p {
+    margin-top: 11px;
+    font-size: 17px;
+    color: rgba(255, 255, 255, 0.764);
+}
+
+#mid {
+   
+    margin-top: 21px;
+    width: 100%;
+    height: 120vh;
+    background-color: rgb(200, 226, 226);
+
+}
+
+#mid1 {
+    margin-top: 21px;
+   
+    width: 40%;
+    height: 200px;
+    margin-left: 400px;
+    text-align: center;
+
+}
+
+#mid1 h5 {
+    margin-top: 11px;
+    font-size: 23px;
+}
+
+#mid1 h2 {
+    margin-top: 5px;
+    font-size: 50px;
+}
+
+#mid1 p {
+    margin-top: 11px;
+    font-size: 20px;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.827);
+}
+
+#mid2 {
+   
+    margin-top: 21px;
+    height: 600px;
+    width: 80%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 130px;
+
+}
+
+.mid3 {
+    
+    margin-top: 21px;
+    height: 550px;
+    width: 40%;
+}
+
+.mid4 h4 {
+    font-size: 30px;
+    margin-top: 21px;
+
+}
+
+.mid4 p {
+    font-size: 20px;
+}
+
+#style {
+   
+    margin-top: 21px;
+    width: 100%;
+    height: 300px;
+    text-align: center;
+    background-color: rgb(202, 211, 211);
+}
+
+#style h3 {
+    margin-top: 21px;
+    font-size: 50px;
+}
+
+#style p {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: bolder;
+    color: rgba(0, 0, 0, 0.808);
+}
+
+#style button {
+    margin-top: 15px;
+    width: 150px;
+    height: 50px;
+    background-color: rgb(23, 164, 219);
+    font-weight: bolder;
+    border-radius: 25px;
+    padding: 11px;
+    font-size: 15px;
+    color: white;
+
+}
+
+#get {
+    height: 300px;
+    
+    margin-top: 21px;
+    background-color: aqua;
+    text-align: center;
+}
+
+#get h2 {
+    margin-top: 21px;
+    font-size: 40px;
+}
+
+#get p {
+    margin-top: 15px;
+    font-size: 26px;
+    color: rgb(13, 69, 69);
+}
+
+#get button {
+    margin-top: 21px;
+    width: 160px;
+    height: 55px;
+    border-radius: 21px;
+    background: rgba(255, 255, 255, 0.426);
+    font-size: 20px;
+    padding: 7px;
+}
+
+footer {
+    margin-top: 21px;
+    width: 100%;
+    height: 450px;
+    
+    background-color: rgba(5, 5, 56, 0.901);
+    color: white;
+}
+
+#site {
+    height: 430px;
+   
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.site1 {
+    width: 20%;
+    height: 350px;
+    
+    text-align: center;
+}
+
+.site1 img {
+    width: 50px;
+    height: 50px;
+    margin-top: 21px;
+}
+
+.site1 h4 {
+    font-size: 25px;
+    margin-top: 24px;
+}
+
+.site1 p {
+    margin-top: 24px;
+    color: rgba(255, 255, 255, 0.726);
+}
+
+.site1 input {
+    margin-top: 21px;
+    width: 250px;
+    height: 55px;
+    background-color: black;
+    color: white;
+    font-weight: bolder;
+    text-align: center;
+    font-size: 15px;
+}
